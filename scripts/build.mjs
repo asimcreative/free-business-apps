@@ -17,6 +17,9 @@ const groups = categories
   .map((c) => ({ ...c, items: apps.filter((a) => a.category === c.id) }))
   .filter((g) => g.items.length);
 
+const names = groups.map((g) => g.name.toLowerCase());
+const forWhom = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0];
+
 const card = (a) => `<td width="33%" valign="top">
 <a href="${a.demo}"><img src="thumbs/${a.name}.jpg" alt="${esc(a.title)}: screenshot of the live demo" width="100%"></a><br>
 <b><a href="${a.demo}">${esc(a.title)}</a></b><br>
@@ -32,7 +35,7 @@ const table = (items) => {
 
 const readme = `# Free Business Apps
 
-**${n} free, open-source business apps for shops, restaurants, clinics, schools and small offices. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
+**${n} free, open-source business apps for ${forWhom}. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
 
 [![Apps: ${n}](https://img.shields.io/badge/apps-${n}-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 

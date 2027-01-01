@@ -1,6 +1,6 @@
 # Free Business Apps
 
-**10 free, open-source business apps for shops, restaurants, clinics, schools and small offices. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
+**10 free, open-source business apps for food and hospitality. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
 
 [![Apps: 10](https://img.shields.io/badge/apps-10-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
