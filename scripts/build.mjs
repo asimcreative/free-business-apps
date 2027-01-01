@@ -17,8 +17,7 @@ const groups = categories
   .map((c) => ({ ...c, items: apps.filter((a) => a.category === c.id) }))
   .filter((g) => g.items.length);
 
-const names = groups.map((g) => g.name.toLowerCase());
-const forWhom = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0];
+const forWhom = groups.length > 1 ? `small businesses, in ${groups.length} groups so far: ${groups.map((g) => g.name).join(', ')}` : groups[0].name.toLowerCase();
 
 const card = (a) => `<td width="33%" valign="top">
 <a href="${a.demo}"><img src="thumbs/${a.name}.jpg" alt="${esc(a.title)}: screenshot of the live demo" width="100%"></a><br>
