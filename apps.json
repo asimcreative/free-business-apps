@@ -1,0 +1,154 @@
+{
+  "categories": [
+    {
+      "id": "Food",
+      "name": "Food and hospitality"
+    },
+    {
+      "id": "Health",
+      "name": "Health and fitness"
+    },
+    {
+      "id": "Retail",
+      "name": "Shops and retail"
+    },
+    {
+      "id": "Ecommerce",
+      "name": "Online stores"
+    },
+    {
+      "id": "Services",
+      "name": "Services and bookings"
+    },
+    {
+      "id": "Education",
+      "name": "Schools and tutors"
+    },
+    {
+      "id": "Property",
+      "name": "Property and construction"
+    },
+    {
+      "id": "Finance",
+      "name": "Money and accounts"
+    },
+    {
+      "id": "Transport",
+      "name": "Transport and delivery"
+    },
+    {
+      "id": "Agriculture",
+      "name": "Farms and markets"
+    },
+    {
+      "id": "Community",
+      "name": "Community and charity"
+    },
+    {
+      "id": "Office",
+      "name": "Office and staff"
+    }
+  ],
+  "apps": [
+    {
+      "name": "restaurant-qr-ordering",
+      "title": "Restaurant QR Ordering",
+      "description": "QR code table ordering for restaurants: menu, kitchen display, sales",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/restaurant-qr-ordering/",
+      "demo": "https://asimcreative.github.io/restaurant-qr-ordering/demo/#/guest?table=4",
+      "video": "https://asimcreative.github.io/restaurant-qr-ordering/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/restaurant-qr-ordering"
+    },
+    {
+      "name": "cafe-loyalty-card",
+      "title": "Cafe Loyalty Card",
+      "description": "Digital stamp card for cafes: stamp by phone, free items, regulars",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/cafe-loyalty-card/",
+      "demo": "https://asimcreative.github.io/cafe-loyalty-card/demo/#/counter",
+      "video": "https://asimcreative.github.io/cafe-loyalty-card/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/cafe-loyalty-card"
+    },
+    {
+      "name": "bakery-preorder-board",
+      "title": "Bakery Pre-order Board",
+      "description": "Bakery pre-order system: cake orders, pickup slots, bake list by day",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/bakery-preorder-board/",
+      "demo": "https://asimcreative.github.io/bakery-preorder-board/demo/#/shop",
+      "video": "https://asimcreative.github.io/bakery-preorder-board/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/bakery-preorder-board"
+    },
+    {
+      "name": "food-delivery-dispatch",
+      "title": "Food Delivery Dispatch",
+      "description": "Restaurant delivery dispatch: assign riders, track orders and times",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/food-delivery-dispatch/",
+      "demo": "https://asimcreative.github.io/food-delivery-dispatch/demo/#/order",
+      "video": "https://asimcreative.github.io/food-delivery-dispatch/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/food-delivery-dispatch"
+    },
+    {
+      "name": "table-reservation-book",
+      "title": "Table Reservation Book",
+      "description": "Restaurant table booking: online reservations, host day view, no-shows",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/table-reservation-book/",
+      "demo": "https://asimcreative.github.io/table-reservation-book/demo/#/book",
+      "video": "https://asimcreative.github.io/table-reservation-book/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/table-reservation-book"
+    },
+    {
+      "name": "tiffin-service-manager",
+      "title": "Tiffin Service Manager",
+      "description": "Tiffin and meal subscription manager: cooking count, routes, bills",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/tiffin-service-manager/",
+      "demo": "https://asimcreative.github.io/tiffin-service-manager/demo/#/my?c=c1",
+      "video": "https://asimcreative.github.io/tiffin-service-manager/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/tiffin-service-manager"
+    },
+    {
+      "name": "catering-quote-builder",
+      "title": "Catering Quote Builder",
+      "description": "Catering quote maker: per head menu prices, charges, printable quotes",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/catering-quote-builder/",
+      "demo": "https://asimcreative.github.io/catering-quote-builder/demo/#/quotes",
+      "video": "https://asimcreative.github.io/catering-quote-builder/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/catering-quote-builder"
+    },
+    {
+      "name": "cloud-kitchen-order-board",
+      "title": "Cloud Kitchen Order Board",
+      "description": "Order board for cloud kitchens: many brands, prep timers, late alerts",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/cloud-kitchen-order-board/",
+      "demo": "https://asimcreative.github.io/cloud-kitchen-order-board/demo/#/board",
+      "video": "https://asimcreative.github.io/cloud-kitchen-order-board/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/cloud-kitchen-order-board"
+    },
+    {
+      "name": "hotel-front-desk",
+      "title": "Hotel Front Desk",
+      "description": "Hotel front desk: room grid, check-in, check-out, folio, housekeeping",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/hotel-front-desk/",
+      "demo": "https://asimcreative.github.io/hotel-front-desk/demo/#/desk",
+      "video": "https://asimcreative.github.io/hotel-front-desk/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/hotel-front-desk"
+    },
+    {
+      "name": "juice-bar-counter",
+      "title": "Juice Bar Counter",
+      "description": "Juice bar POS: big drink buttons, pickup tokens, calling screen, sales",
+      "category": "Food",
+      "site": "https://asimcreative.github.io/juice-bar-counter/",
+      "demo": "https://asimcreative.github.io/juice-bar-counter/demo/#/counter",
+      "video": "https://asimcreative.github.io/juice-bar-counter/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/juice-bar-counter"
+    }
+  ]
+}

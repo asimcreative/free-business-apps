@@ -1,0 +1,15 @@
+{
+  "name": "free-business-apps",
+  "version": "1.0.0",
+  "description": "Free open-source business apps with live demos, videos and code",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "homepage": "https://asimcreative.github.io/apps/",
+  "repository": "github:asimcreative/free-business-apps",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/validate.mjs && node scripts/build.mjs --check"
+  }
+}

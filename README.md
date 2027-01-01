@@ -1,0 +1,118 @@
+# Free Business Apps
+
+**10 free, open-source business apps for shops, restaurants, clinics, schools and small offices. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
+
+[![Apps: 10](https://img.shields.io/badge/apps-10-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**[Search all apps on the website](https://asimcreative.github.io/apps/)** · **[What every app has](#what-every-app-has)** · **[All apps](#all-apps)**
+
+More apps are added as each one is finished. Star or watch this repo to see them as they come.
+
+## What every app has
+
+- **A live demo in the browser.** Open it and use every screen at once. Sample data loads on the first visit, and there is no sign-up and no install.
+- **Real screenshots and a short video.** The video has no sound and has subtitles, so you can watch it anywhere.
+- **Plain HTML, CSS and JavaScript.** No build step and no server code. Download the repo, start any static file server, and it runs.
+- **Data stays in your browser.** The demos save to localStorage. Nothing is sent to a server.
+- **MIT license.** Use the code for your own business or for client work, change it and sell what you build with it.
+
+## Who it is for
+
+Business owners who want to see how a system would work in their place before they pay for one. Developers and freelancers who build systems for small businesses and want a working starting point. Students who want real projects to study and extend.
+
+## All apps
+
+- [Food and hospitality](#food-and-hospitality) (10)
+
+### Food and hospitality
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/restaurant-qr-ordering/demo/#/guest?table=4"><img src="thumbs/restaurant-qr-ordering.jpg" alt="Restaurant QR Ordering: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/restaurant-qr-ordering/demo/#/guest?table=4">Restaurant QR Ordering</a></b><br>
+QR code table ordering for restaurants: menu, kitchen display, sales<br>
+<a href="https://asimcreative.github.io/restaurant-qr-ordering/demo/#/guest?table=4">Live demo</a> · <a href="https://asimcreative.github.io/restaurant-qr-ordering/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/restaurant-qr-ordering">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/cafe-loyalty-card/demo/#/counter"><img src="thumbs/cafe-loyalty-card.jpg" alt="Cafe Loyalty Card: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/cafe-loyalty-card/demo/#/counter">Cafe Loyalty Card</a></b><br>
+Digital stamp card for cafes: stamp by phone, free items, regulars<br>
+<a href="https://asimcreative.github.io/cafe-loyalty-card/demo/#/counter">Live demo</a> · <a href="https://asimcreative.github.io/cafe-loyalty-card/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/cafe-loyalty-card">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/bakery-preorder-board/demo/#/shop"><img src="thumbs/bakery-preorder-board.jpg" alt="Bakery Pre-order Board: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/bakery-preorder-board/demo/#/shop">Bakery Pre-order Board</a></b><br>
+Bakery pre-order system: cake orders, pickup slots, bake list by day<br>
+<a href="https://asimcreative.github.io/bakery-preorder-board/demo/#/shop">Live demo</a> · <a href="https://asimcreative.github.io/bakery-preorder-board/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/bakery-preorder-board">Code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/food-delivery-dispatch/demo/#/order"><img src="thumbs/food-delivery-dispatch.jpg" alt="Food Delivery Dispatch: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/food-delivery-dispatch/demo/#/order">Food Delivery Dispatch</a></b><br>
+Restaurant delivery dispatch: assign riders, track orders and times<br>
+<a href="https://asimcreative.github.io/food-delivery-dispatch/demo/#/order">Live demo</a> · <a href="https://asimcreative.github.io/food-delivery-dispatch/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/food-delivery-dispatch">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/table-reservation-book/demo/#/book"><img src="thumbs/table-reservation-book.jpg" alt="Table Reservation Book: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/table-reservation-book/demo/#/book">Table Reservation Book</a></b><br>
+Restaurant table booking: online reservations, host day view, no-shows<br>
+<a href="https://asimcreative.github.io/table-reservation-book/demo/#/book">Live demo</a> · <a href="https://asimcreative.github.io/table-reservation-book/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/table-reservation-book">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/tiffin-service-manager/demo/#/my?c=c1"><img src="thumbs/tiffin-service-manager.jpg" alt="Tiffin Service Manager: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/tiffin-service-manager/demo/#/my?c=c1">Tiffin Service Manager</a></b><br>
+Tiffin and meal subscription manager: cooking count, routes, bills<br>
+<a href="https://asimcreative.github.io/tiffin-service-manager/demo/#/my?c=c1">Live demo</a> · <a href="https://asimcreative.github.io/tiffin-service-manager/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/tiffin-service-manager">Code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/catering-quote-builder/demo/#/quotes"><img src="thumbs/catering-quote-builder.jpg" alt="Catering Quote Builder: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/catering-quote-builder/demo/#/quotes">Catering Quote Builder</a></b><br>
+Catering quote maker: per head menu prices, charges, printable quotes<br>
+<a href="https://asimcreative.github.io/catering-quote-builder/demo/#/quotes">Live demo</a> · <a href="https://asimcreative.github.io/catering-quote-builder/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/catering-quote-builder">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/cloud-kitchen-order-board/demo/#/board"><img src="thumbs/cloud-kitchen-order-board.jpg" alt="Cloud Kitchen Order Board: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/cloud-kitchen-order-board/demo/#/board">Cloud Kitchen Order Board</a></b><br>
+Order board for cloud kitchens: many brands, prep timers, late alerts<br>
+<a href="https://asimcreative.github.io/cloud-kitchen-order-board/demo/#/board">Live demo</a> · <a href="https://asimcreative.github.io/cloud-kitchen-order-board/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/cloud-kitchen-order-board">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/hotel-front-desk/demo/#/desk"><img src="thumbs/hotel-front-desk.jpg" alt="Hotel Front Desk: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/hotel-front-desk/demo/#/desk">Hotel Front Desk</a></b><br>
+Hotel front desk: room grid, check-in, check-out, folio, housekeeping<br>
+<a href="https://asimcreative.github.io/hotel-front-desk/demo/#/desk">Live demo</a> · <a href="https://asimcreative.github.io/hotel-front-desk/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/hotel-front-desk">Code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/juice-bar-counter/demo/#/counter"><img src="thumbs/juice-bar-counter.jpg" alt="Juice Bar Counter: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/juice-bar-counter/demo/#/counter">Juice Bar Counter</a></b><br>
+Juice bar POS: big drink buttons, pickup tokens, calling screen, sales<br>
+<a href="https://asimcreative.github.io/juice-bar-counter/demo/#/counter">Live demo</a> · <a href="https://asimcreative.github.io/juice-bar-counter/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/juice-bar-counter">Code</a>
+</td>
+</tr>
+</table>
+
+## Run an app on your own computer
+
+1. Clone the app's repository, for example `git clone https://github.com/asimcreative/restaurant-qr-ordering.git`
+2. In the folder, start any static file server, for example `python -m http.server 8000`
+3. Open `http://localhost:8000/` in your browser.
+
+Each app's README says which file holds its sample data and settings.
+
+## Suggest an app
+
+Is there a business system you want to see here? [Open an issue](https://github.com/asimcreative/free-business-apps/issues/new) with the kind of business and the three or four screens it needs. Problems with one app go to that app's own repository.
+
+## About this list
+
+This list is built from [apps.json](apps.json) by `node scripts/build.mjs`, and `npm test` checks that the two match. The apps are made by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
+
+## License
+
+[MIT](LICENSE). Each app has its own MIT license in its repository.
