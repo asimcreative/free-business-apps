@@ -199,6 +199,106 @@
       "demo": "https://asimcreative.github.io/physio-session-tracker/demo/#/today",
       "video": "https://asimcreative.github.io/physio-session-tracker/docs/demo.mp4",
       "code": "https://github.com/asimcreative/physio-session-tracker"
+    },
+    {
+      "name": "blood-donor-registry",
+      "title": "Blood Donor Registry",
+      "description": "Blood donor registry: donors by group and area, requests, matching",
+      "category": "Health",
+      "site": "https://asimcreative.github.io/blood-donor-registry/",
+      "demo": "https://asimcreative.github.io/blood-donor-registry/demo/#/join",
+      "video": "https://asimcreative.github.io/blood-donor-registry/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/blood-donor-registry"
+    },
+    {
+      "name": "lab-sample-tracker",
+      "title": "Lab Sample Tracker",
+      "description": "Lab sample tracking for diagnostic labs: register, track, pickup",
+      "category": "Health",
+      "site": "https://asimcreative.github.io/lab-sample-tracker/",
+      "demo": "https://asimcreative.github.io/lab-sample-tracker/demo/#/desk",
+      "video": "https://asimcreative.github.io/lab-sample-tracker/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/lab-sample-tracker"
+    },
+    {
+      "name": "vaccination-reminder-card",
+      "title": "Vaccination Reminder Card",
+      "description": "Child vaccination card: due and overdue doses, reminders, printing",
+      "category": "Health",
+      "site": "https://asimcreative.github.io/vaccination-reminder-card/",
+      "demo": "https://asimcreative.github.io/vaccination-reminder-card/demo/#/children",
+      "video": "https://asimcreative.github.io/vaccination-reminder-card/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/vaccination-reminder-card"
+    },
+    {
+      "name": "udhaar-khata-book",
+      "title": "Udhaar Khata Book",
+      "description": "Udhaar khata for shops: customer credit, payments, balances, reminders",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/udhaar-khata-book/",
+      "demo": "https://asimcreative.github.io/udhaar-khata-book/demo/#/counter",
+      "video": "https://asimcreative.github.io/udhaar-khata-book/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/udhaar-khata-book"
+    },
+    {
+      "name": "retail-pos-counter",
+      "title": "Retail POS Counter",
+      "description": "Point of sale for small shops: barcode scan, change, receipts, reports",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/retail-pos-counter/",
+      "demo": "https://asimcreative.github.io/retail-pos-counter/demo/#/counter",
+      "video": "https://asimcreative.github.io/retail-pos-counter/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/retail-pos-counter"
+    },
+    {
+      "name": "mobile-repair-tracker",
+      "title": "Mobile Repair Tracker",
+      "description": "Phone repair shop job cards, estimates, bench board and status page",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/mobile-repair-tracker/",
+      "demo": "https://asimcreative.github.io/mobile-repair-tracker/demo/#/jobs",
+      "video": "https://asimcreative.github.io/mobile-repair-tracker/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/mobile-repair-tracker"
+    },
+    {
+      "name": "tailor-order-book",
+      "title": "Tailor Order Book",
+      "description": "Tailor shop order book: customer measurements, suit orders, delivery",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/tailor-order-book/",
+      "demo": "https://asimcreative.github.io/tailor-order-book/demo/#/today",
+      "video": "https://asimcreative.github.io/tailor-order-book/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/tailor-order-book"
+    },
+    {
+      "name": "laundry-order-tracker",
+      "title": "Laundry Order Tracker",
+      "description": "Laundry and dry cleaning order tracker: tags, status board, pickup",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/laundry-order-tracker/",
+      "demo": "https://asimcreative.github.io/laundry-order-tracker/demo/#/counter",
+      "video": "https://asimcreative.github.io/laundry-order-tracker/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/laundry-order-tracker"
+    },
+    {
+      "name": "optical-shop-orders",
+      "title": "Optical Shop Orders",
+      "description": "Optical shop order system: prescriptions, frames, lenses, lab status",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/optical-shop-orders/",
+      "demo": "https://asimcreative.github.io/optical-shop-orders/demo/#/new",
+      "video": "https://asimcreative.github.io/optical-shop-orders/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/optical-shop-orders"
+    },
+    {
+      "name": "hardware-quote-maker",
+      "title": "Hardware Store Quote Maker",
+      "description": "Hardware store quotation maker: items, rates, print, quote to order",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/hardware-quote-maker/",
+      "demo": "https://asimcreative.github.io/hardware-quote-maker/demo/#/quotes",
+      "video": "https://asimcreative.github.io/hardware-quote-maker/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/hardware-quote-maker"
     }
   ]
 }

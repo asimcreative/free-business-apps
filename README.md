@@ -1,8 +1,8 @@
 # Free Business Apps
 
-**15 free, open-source business apps for small businesses, in 2 groups so far: Food and hospitality, Health and fitness. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
+**25 free, open-source business apps for small businesses, in 3 groups so far: Food and hospitality, Health and fitness, Shops and retail. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
 
-[![Apps: 15](https://img.shields.io/badge/apps-15-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Apps: 25](https://img.shields.io/badge/apps-25-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **[Search all apps on the website](https://asimcreative.github.io/apps/)** · **[What every app has](#what-every-app-has)** · **[All apps](#all-apps)**
 
@@ -23,7 +23,8 @@ Business owners who want to see how a system would work in their place before th
 ## All apps
 
 - [Food and hospitality](#food-and-hospitality) (10)
-- [Health and fitness](#health-and-fitness) (5)
+- [Health and fitness](#health-and-fitness) (8)
+- [Shops and retail](#shops-and-retail) (7)
 
 ### Food and hospitality
 
@@ -133,6 +134,79 @@ Gym membership software: members, door check-in, renewals, income<br>
 <b><a href="https://asimcreative.github.io/physio-session-tracker/demo/#/today">Physio Session Tracker</a></b><br>
 Physiotherapy session package tracker: sessions left, notes, exercises<br>
 <a href="https://asimcreative.github.io/physio-session-tracker/demo/#/today">Live demo</a> · <a href="https://asimcreative.github.io/physio-session-tracker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/physio-session-tracker">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/blood-donor-registry/demo/#/join"><img src="thumbs/blood-donor-registry.jpg" alt="Blood Donor Registry: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/blood-donor-registry/demo/#/join">Blood Donor Registry</a></b><br>
+Blood donor registry: donors by group and area, requests, matching<br>
+<a href="https://asimcreative.github.io/blood-donor-registry/demo/#/join">Live demo</a> · <a href="https://asimcreative.github.io/blood-donor-registry/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/blood-donor-registry">Code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/lab-sample-tracker/demo/#/desk"><img src="thumbs/lab-sample-tracker.jpg" alt="Lab Sample Tracker: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/lab-sample-tracker/demo/#/desk">Lab Sample Tracker</a></b><br>
+Lab sample tracking for diagnostic labs: register, track, pickup<br>
+<a href="https://asimcreative.github.io/lab-sample-tracker/demo/#/desk">Live demo</a> · <a href="https://asimcreative.github.io/lab-sample-tracker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/lab-sample-tracker">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/vaccination-reminder-card/demo/#/children"><img src="thumbs/vaccination-reminder-card.jpg" alt="Vaccination Reminder Card: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/vaccination-reminder-card/demo/#/children">Vaccination Reminder Card</a></b><br>
+Child vaccination card: due and overdue doses, reminders, printing<br>
+<a href="https://asimcreative.github.io/vaccination-reminder-card/demo/#/children">Live demo</a> · <a href="https://asimcreative.github.io/vaccination-reminder-card/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/vaccination-reminder-card">Code</a>
+</td>
+</tr>
+</table>
+
+### Shops and retail
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/udhaar-khata-book/demo/#/counter"><img src="thumbs/udhaar-khata-book.jpg" alt="Udhaar Khata Book: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/udhaar-khata-book/demo/#/counter">Udhaar Khata Book</a></b><br>
+Udhaar khata for shops: customer credit, payments, balances, reminders<br>
+<a href="https://asimcreative.github.io/udhaar-khata-book/demo/#/counter">Live demo</a> · <a href="https://asimcreative.github.io/udhaar-khata-book/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/udhaar-khata-book">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/retail-pos-counter/demo/#/counter"><img src="thumbs/retail-pos-counter.jpg" alt="Retail POS Counter: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/retail-pos-counter/demo/#/counter">Retail POS Counter</a></b><br>
+Point of sale for small shops: barcode scan, change, receipts, reports<br>
+<a href="https://asimcreative.github.io/retail-pos-counter/demo/#/counter">Live demo</a> · <a href="https://asimcreative.github.io/retail-pos-counter/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/retail-pos-counter">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/mobile-repair-tracker/demo/#/jobs"><img src="thumbs/mobile-repair-tracker.jpg" alt="Mobile Repair Tracker: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/mobile-repair-tracker/demo/#/jobs">Mobile Repair Tracker</a></b><br>
+Phone repair shop job cards, estimates, bench board and status page<br>
+<a href="https://asimcreative.github.io/mobile-repair-tracker/demo/#/jobs">Live demo</a> · <a href="https://asimcreative.github.io/mobile-repair-tracker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/mobile-repair-tracker">Code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/tailor-order-book/demo/#/today"><img src="thumbs/tailor-order-book.jpg" alt="Tailor Order Book: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/tailor-order-book/demo/#/today">Tailor Order Book</a></b><br>
+Tailor shop order book: customer measurements, suit orders, delivery<br>
+<a href="https://asimcreative.github.io/tailor-order-book/demo/#/today">Live demo</a> · <a href="https://asimcreative.github.io/tailor-order-book/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/tailor-order-book">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/laundry-order-tracker/demo/#/counter"><img src="thumbs/laundry-order-tracker.jpg" alt="Laundry Order Tracker: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/laundry-order-tracker/demo/#/counter">Laundry Order Tracker</a></b><br>
+Laundry and dry cleaning order tracker: tags, status board, pickup<br>
+<a href="https://asimcreative.github.io/laundry-order-tracker/demo/#/counter">Live demo</a> · <a href="https://asimcreative.github.io/laundry-order-tracker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/laundry-order-tracker">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/optical-shop-orders/demo/#/new"><img src="thumbs/optical-shop-orders.jpg" alt="Optical Shop Orders: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/optical-shop-orders/demo/#/new">Optical Shop Orders</a></b><br>
+Optical shop order system: prescriptions, frames, lenses, lab status<br>
+<a href="https://asimcreative.github.io/optical-shop-orders/demo/#/new">Live demo</a> · <a href="https://asimcreative.github.io/optical-shop-orders/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/optical-shop-orders">Code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/hardware-quote-maker/demo/#/quotes"><img src="thumbs/hardware-quote-maker.jpg" alt="Hardware Store Quote Maker: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/hardware-quote-maker/demo/#/quotes">Hardware Store Quote Maker</a></b><br>
+Hardware store quotation maker: items, rates, print, quote to order<br>
+<a href="https://asimcreative.github.io/hardware-quote-maker/demo/#/quotes">Live demo</a> · <a href="https://asimcreative.github.io/hardware-quote-maker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/hardware-quote-maker">Code</a>
 </td>
 </tr>
 </table>
