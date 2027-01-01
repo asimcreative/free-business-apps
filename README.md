@@ -1,8 +1,8 @@
 # Free Business Apps
 
-**10 free, open-source business apps for food and hospitality. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
+**15 free, open-source business apps for food and hospitality and health and fitness. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
 
-[![Apps: 10](https://img.shields.io/badge/apps-10-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Apps: 15](https://img.shields.io/badge/apps-15-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **[Search all apps on the website](https://asimcreative.github.io/apps/)** · **[What every app has](#what-every-app-has)** · **[All apps](#all-apps)**
 
@@ -23,6 +23,7 @@ Business owners who want to see how a system would work in their place before th
 ## All apps
 
 - [Food and hospitality](#food-and-hospitality) (10)
+- [Health and fitness](#health-and-fitness) (5)
 
 ### Food and hospitality
 
@@ -93,6 +94,45 @@ Hotel front desk: room grid, check-in, check-out, folio, housekeeping<br>
 <b><a href="https://asimcreative.github.io/juice-bar-counter/demo/#/counter">Juice Bar Counter</a></b><br>
 Juice bar POS: big drink buttons, pickup tokens, calling screen, sales<br>
 <a href="https://asimcreative.github.io/juice-bar-counter/demo/#/counter">Live demo</a> · <a href="https://asimcreative.github.io/juice-bar-counter/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/juice-bar-counter">Code</a>
+</td>
+</tr>
+</table>
+
+### Health and fitness
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/clinic-token-queue/demo/#/take"><img src="thumbs/clinic-token-queue.jpg" alt="Clinic Token Queue: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/clinic-token-queue/demo/#/take">Clinic Token Queue</a></b><br>
+Clinic token queue system: phone tokens, TV display, doctor call next<br>
+<a href="https://asimcreative.github.io/clinic-token-queue/demo/#/take">Live demo</a> · <a href="https://asimcreative.github.io/clinic-token-queue/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/clinic-token-queue">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/pharmacy-expiry-tracker/demo/#/overview"><img src="thumbs/pharmacy-expiry-tracker.jpg" alt="Pharmacy Expiry Tracker: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/pharmacy-expiry-tracker/demo/#/overview">Pharmacy Expiry Tracker</a></b><br>
+Medicine expiry tracker for pharmacies: batches, alerts, low stock<br>
+<a href="https://asimcreative.github.io/pharmacy-expiry-tracker/demo/#/overview">Live demo</a> · <a href="https://asimcreative.github.io/pharmacy-expiry-tracker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/pharmacy-expiry-tracker">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/dental-appointment-book/demo/#/calendar"><img src="thumbs/dental-appointment-book.jpg" alt="Dental Appointment Book: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/dental-appointment-book/demo/#/calendar">Dental Appointment Book</a></b><br>
+Dental clinic appointment calendar, patient history and reminders<br>
+<a href="https://asimcreative.github.io/dental-appointment-book/demo/#/calendar">Live demo</a> · <a href="https://asimcreative.github.io/dental-appointment-book/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/dental-appointment-book">Code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/gym-membership-desk/demo/#/door"><img src="thumbs/gym-membership-desk.jpg" alt="Gym Membership Desk: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/gym-membership-desk/demo/#/door">Gym Membership Desk</a></b><br>
+Gym membership software: members, door check-in, renewals, income<br>
+<a href="https://asimcreative.github.io/gym-membership-desk/demo/#/door">Live demo</a> · <a href="https://asimcreative.github.io/gym-membership-desk/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/gym-membership-desk">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/physio-session-tracker/demo/#/today"><img src="thumbs/physio-session-tracker.jpg" alt="Physio Session Tracker: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/physio-session-tracker/demo/#/today">Physio Session Tracker</a></b><br>
+Physiotherapy session package tracker: sessions left, notes, exercises<br>
+<a href="https://asimcreative.github.io/physio-session-tracker/demo/#/today">Live demo</a> · <a href="https://asimcreative.github.io/physio-session-tracker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/physio-session-tracker">Code</a>
 </td>
 </tr>
 </table>
