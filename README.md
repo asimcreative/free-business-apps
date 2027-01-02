@@ -1,8 +1,8 @@
 # Free Business Apps
 
-**25 free, open-source business apps for small businesses, in 3 groups so far: Food and hospitality, Health and fitness, Shops and retail. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
+**30 free, open-source business apps for small businesses, in 4 groups so far: Food and hospitality, Health and fitness, Shops and retail, Online stores. Every app has a live demo you can try in your browser, a short video and the full code under the MIT license.**
 
-[![Apps: 25](https://img.shields.io/badge/apps-25-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Apps: 30](https://img.shields.io/badge/apps-30-123b5c.svg)](#all-apps) [![CI](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/free-business-apps/actions/workflows/ci.yml) [![No sign-up](https://img.shields.io/badge/sign--up-not%20needed-555.svg)](#what-every-app-has) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **[Search all apps on the website](https://asimcreative.github.io/apps/)** · **[What every app has](#what-every-app-has)** · **[All apps](#all-apps)**
 
@@ -24,7 +24,8 @@ Business owners who want to see how a system would work in their place before th
 
 - [Food and hospitality](#food-and-hospitality) (10)
 - [Health and fitness](#health-and-fitness) (8)
-- [Shops and retail](#shops-and-retail) (7)
+- [Shops and retail](#shops-and-retail) (10)
+- [Online stores](#online-stores) (2)
 
 ### Food and hospitality
 
@@ -207,6 +208,45 @@ Optical shop order system: prescriptions, frames, lenses, lab status<br>
 <b><a href="https://asimcreative.github.io/hardware-quote-maker/demo/#/quotes">Hardware Store Quote Maker</a></b><br>
 Hardware store quotation maker: items, rates, print, quote to order<br>
 <a href="https://asimcreative.github.io/hardware-quote-maker/demo/#/quotes">Live demo</a> · <a href="https://asimcreative.github.io/hardware-quote-maker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/hardware-quote-maker">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/school-booklist-shop/demo/#/parent"><img src="thumbs/school-booklist-shop.jpg" alt="School Book List Shop: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/school-booklist-shop/demo/#/parent">School Book List Shop</a></b><br>
+School book list app for bookshops: class sets, missing items, sales<br>
+<a href="https://asimcreative.github.io/school-booklist-shop/demo/#/parent">Live demo</a> · <a href="https://asimcreative.github.io/school-booklist-shop/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/school-booklist-shop">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/warranty-card-tracker/demo/#/check?q=0300-0000003"><img src="thumbs/warranty-card-tracker.jpg" alt="Warranty Card Tracker: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/warranty-card-tracker/demo/#/check?q=0300-0000003">Warranty Card Tracker</a></b><br>
+Warranty tracker for electronics shops: serial lookup, cards, claims<br>
+<a href="https://asimcreative.github.io/warranty-card-tracker/demo/#/check?q=0300-0000003">Live demo</a> · <a href="https://asimcreative.github.io/warranty-card-tracker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/warranty-card-tracker">Code</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/gold-price-calculator/demo/#/counter"><img src="thumbs/gold-price-calculator.jpg" alt="Gold Price Calculator: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/gold-price-calculator/demo/#/counter">Gold Price Calculator</a></b><br>
+Gold price calculator for jewellers: rate, purity, making, estimates<br>
+<a href="https://asimcreative.github.io/gold-price-calculator/demo/#/counter">Live demo</a> · <a href="https://asimcreative.github.io/gold-price-calculator/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/gold-price-calculator">Code</a>
+</td>
+</tr>
+</table>
+
+### Online stores
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/cod-order-risk-checker/demo/#/check"><img src="thumbs/cod-order-risk-checker.jpg" alt="COD Order Risk Checker: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/cod-order-risk-checker/demo/#/check">COD Order Risk Checker</a></b><br>
+Spot risky COD orders before shipping: tunable rules, call list, CSV<br>
+<a href="https://asimcreative.github.io/cod-order-risk-checker/demo/#/check">Live demo</a> · <a href="https://asimcreative.github.io/cod-order-risk-checker/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/cod-order-risk-checker">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://asimcreative.github.io/order-tracking-page/demo/#/track"><img src="thumbs/order-tracking-page.jpg" alt="Order Tracking Page: screenshot of the live demo" width="100%"></a><br>
+<b><a href="https://asimcreative.github.io/order-tracking-page/demo/#/track">Order Tracking Page</a></b><br>
+Order tracking page for online shops: status timeline and admin screen<br>
+<a href="https://asimcreative.github.io/order-tracking-page/demo/#/track">Live demo</a> · <a href="https://asimcreative.github.io/order-tracking-page/docs/demo.mp4">Video</a> · <a href="https://github.com/asimcreative/order-tracking-page">Code</a>
 </td>
 </tr>
 </table>

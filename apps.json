@@ -299,6 +299,56 @@
       "demo": "https://asimcreative.github.io/hardware-quote-maker/demo/#/quotes",
       "video": "https://asimcreative.github.io/hardware-quote-maker/docs/demo.mp4",
       "code": "https://github.com/asimcreative/hardware-quote-maker"
+    },
+    {
+      "name": "school-booklist-shop",
+      "title": "School Book List Shop",
+      "description": "School book list app for bookshops: class sets, missing items, sales",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/school-booklist-shop/",
+      "demo": "https://asimcreative.github.io/school-booklist-shop/demo/#/parent",
+      "video": "https://asimcreative.github.io/school-booklist-shop/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/school-booklist-shop"
+    },
+    {
+      "name": "warranty-card-tracker",
+      "title": "Warranty Card Tracker",
+      "description": "Warranty tracker for electronics shops: serial lookup, cards, claims",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/warranty-card-tracker/",
+      "demo": "https://asimcreative.github.io/warranty-card-tracker/demo/#/check?q=0300-0000003",
+      "video": "https://asimcreative.github.io/warranty-card-tracker/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/warranty-card-tracker"
+    },
+    {
+      "name": "gold-price-calculator",
+      "title": "Gold Price Calculator",
+      "description": "Gold price calculator for jewellers: rate, purity, making, estimates",
+      "category": "Retail",
+      "site": "https://asimcreative.github.io/gold-price-calculator/",
+      "demo": "https://asimcreative.github.io/gold-price-calculator/demo/#/counter",
+      "video": "https://asimcreative.github.io/gold-price-calculator/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/gold-price-calculator"
+    },
+    {
+      "name": "cod-order-risk-checker",
+      "title": "COD Order Risk Checker",
+      "description": "Spot risky COD orders before shipping: tunable rules, call list, CSV",
+      "category": "Ecommerce",
+      "site": "https://asimcreative.github.io/cod-order-risk-checker/",
+      "demo": "https://asimcreative.github.io/cod-order-risk-checker/demo/#/check",
+      "video": "https://asimcreative.github.io/cod-order-risk-checker/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/cod-order-risk-checker"
+    },
+    {
+      "name": "order-tracking-page",
+      "title": "Order Tracking Page",
+      "description": "Order tracking page for online shops: status timeline and admin screen",
+      "category": "Ecommerce",
+      "site": "https://asimcreative.github.io/order-tracking-page/",
+      "demo": "https://asimcreative.github.io/order-tracking-page/demo/#/track",
+      "video": "https://asimcreative.github.io/order-tracking-page/docs/demo.mp4",
+      "code": "https://github.com/asimcreative/order-tracking-page"
     }
   ]
 }
